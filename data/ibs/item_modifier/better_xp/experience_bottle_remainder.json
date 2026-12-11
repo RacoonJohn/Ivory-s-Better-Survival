@@ -1,0 +1,19 @@
+{
+    "type":"filtered",
+    "item_filter":{
+        "predicates": {
+            "potion_contents": {
+                "potions": "mundane"
+            }
+        }
+    },
+    "on_pass": {
+        "type": "set_components",
+        "components": {
+            "use_remainder": {
+                "id": "experience_bottle",
+                "count": 5
+            }
+        }
+    }
+}

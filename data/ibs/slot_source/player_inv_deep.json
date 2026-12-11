@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:group",
+  "terms": [
+    "ibs:player_inv",
+    {
+      "type": "minecraft:contents",
+      "slot_source": "ibs:player_inv",
+      "component": "minecraft:container"
+    },
+    {
+      "type": "minecraft:contents",
+      "slot_source": "ibs:player_inv",
+      "component": "minecraft:bundle_contents"
+    },
+    {
+      "type": "minecraft:contents",
+      "slot_source": {
+        "type": "minecraft:contents",
+        "slot_source": "ibs:player_inv",
+        "component": "minecraft:container"
+      },
+      "component": "minecraft:bundle_contents"
+    },
+    {
+      "type": "minecraft:contents",
+      "slot_source": "ibs:player_inv",
+      "component": "minecraft:charged_projectiles"
+    }
+  ]
+}

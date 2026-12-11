@@ -1,0 +1,19 @@
+{
+    "criteria": {
+        "drink":{
+            "trigger": "consume_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "potion_contents": {
+                            "potions": "mundane"
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "ibs:better_xp/drink_mudane"
+    }
+}

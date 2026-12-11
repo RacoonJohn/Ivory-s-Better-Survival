@@ -1,0 +1,18 @@
+{
+    "type": "filtered",
+    "item_filter": {
+        "predicates": {
+            "damage": {
+                "durability": {
+                    "min": 0
+                }
+            }
+        }
+    },
+    "on_pass": {
+        "type": "set_components",
+        "components": {
+            "repair_cost": 0
+        }
+    }
+}

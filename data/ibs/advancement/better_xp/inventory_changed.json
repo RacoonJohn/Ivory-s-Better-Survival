@@ -1,0 +1,10 @@
+{
+    "criteria": {
+        "changed":{
+            "trigger": "inventory_changed"
+        }            
+    },
+    "rewards": {
+        "function": "ibs:better_xp/inventory_changed"
+    }
+}
